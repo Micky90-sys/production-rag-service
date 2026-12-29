@@ -1,0 +1,17 @@
+[project]
+name = "fintech-rag-demo"
+version = "0.1.0"
+description = "Production-style RAG service over a payments knowledge base, with evals, citations and cost tracking. Runs fully offline by default."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "pydantic>=2.6",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
