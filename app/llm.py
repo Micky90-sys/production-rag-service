@@ -5,9 +5,12 @@ never requires it: without those variables it runs fully offline.
 """
 from __future__ import annotations
 
+import logging
 import os
 
 from .rag import Chunk, extractive_answer
+
+logger = logging.getLogger(__name__)
 
 
 def generate_answer(query: str, results: list[tuple[Chunk, float]]) -> tuple[str, str]:
@@ -17,8 +20,9 @@ def generate_answer(query: str, results: list[tuple[Chunk, float]]) -> tuple[str
     if mode == "openai" and api_key and results:
         try:
             return _openai_answer(query, results, api_key), "openai"
-        except Exception:
-            pass  # never let the optional hosted mode break the service
+        except Exception as exc:  # noqa: BLE001 - deliberate: never let the
+            # optional hosted mode break the service; fall back to local mode
+            logger.warning("Hosted LLM call failed (%s); using local mode", exc)
     return extractive_answer(query, results), "local-extractive"
 
 
