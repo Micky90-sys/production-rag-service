@@ -1,5 +1,7 @@
 # Fintech RAG Service — Production-Style Demo
 
+[![CI](https://github.com/Micky90-sys/production-rag-service/actions/workflows/ci.yml/badge.svg)](https://github.com/Micky90-sys/production-rag-service/actions/workflows/ci.yml)
+
 A retrieval-augmented generation (RAG) service over a payments knowledge base,
 built the way a production engagement would be: **cited answers, a measured
 evaluation harness, and per-query cost tracking** — not just a chat box over
