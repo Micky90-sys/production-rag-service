@@ -2,6 +2,10 @@
 
 [![CI](https://github.com/Micky90-sys/production-rag-service/actions/workflows/ci.yml/badge.svg)](https://github.com/Micky90-sys/production-rag-service/actions/workflows/ci.yml)
 
+**Watch the walkthrough (2:44)** — the code, the eval numbers and the quality gates behind this project.
+
+[![Walkthrough video](https://img.youtube.com/vi/yTuwQ2wYHQs/hqdefault.jpg)](https://www.youtube.com/watch?v=yTuwQ2wYHQs)
+
 A retrieval-augmented generation (RAG) service over a payments knowledge base,
 built the way a production engagement would be: **cited answers, a measured
 evaluation harness, and per-query cost tracking** — not just a chat box over
